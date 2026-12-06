@@ -13,3 +13,16 @@ stat -c 'Device: %d | Inode: %i | Links: %h | Size: %s | %n' -- "$DOWNLOAD_FILE"
 ```
 
 See [storage boundaries](storage.md) and [historical verification](../08-troubleshooting/incidents/INC-007-hardlink-verification.md).
+
+## Read the two directory entries
+
+```mermaid
+flowchart LR
+  D[Download directory entry] --> I[One inode on the bulk filesystem]
+  L[Library directory entry] --> I
+  I --> B[One set of file data blocks]
+```
+
+For an illustrative result, suppose both lines from the stat command report device 42, inode 1201 and link count 2. The two names refer to the same file. Removing one name leaves the other usable. Editing the contents through either name changes the bytes visible through both. This explains how seeding and library playback can use different names without doubling storage, and why a second hardlink offers no protection from disk failure.
+
+Equal sizes alone tell you little. Different devices with the same inode number can identify different files. Compare both fields in one namespace before interpreting the result. The numbers here are illustrative. The recorded movie observation is described above.

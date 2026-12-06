@@ -1,0 +1,4 @@
+flowchart LR
+  D[Download directory entry] --> I[One inode on the bulk filesystem]
+  L[Library directory entry] --> I
+  I --> B[One set of file data blocks]

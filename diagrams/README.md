@@ -154,3 +154,14 @@ flowchart LR
   P --> V[Origin TLS verification was disabled]
   V --> E[Experiment superseded by private access]
 ```
+
+## Hardlinked import
+
+[Mermaid source](hardlink-import.mmd) · [Inspection and interpretation](../docs/09-storage/hardlinks.md)
+
+```mermaid
+flowchart LR
+  D[Download directory entry] --> I[One inode on the bulk filesystem]
+  L[Library directory entry] --> I
+  I --> B[One set of file data blocks]
+```
