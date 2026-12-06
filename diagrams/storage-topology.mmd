@@ -1,0 +1,8 @@
+flowchart LR
+  D["VM 101 /srv/downloads"] -.->|Transport undocumented| C["Media stack /data/downloads"]
+  H["Host-side /srv/music/downloads"] -.->|Mount chain undocumented| C
+  H2["CT 102 host-side /srv/music/movies"] --> R["Historical Radarr /movies bind"]
+  C --> I[Importer]
+  I --> M["Movie backend API root /data/movies"]
+  I --> T["TV backend API root /data/tv"]
+  L[Music library] -.-> U[Music mount details undocumented]

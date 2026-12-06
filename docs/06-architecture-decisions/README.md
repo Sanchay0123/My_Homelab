@@ -1,0 +1,21 @@
+# Architecture decisions
+
+- [ADR-001 — Proxmox VE 9](ADR-001-proxmox-as-hypervisor.md)
+- [ADR-002 — Private guest network](ADR-002-private-vm-network.md)
+- [ADR-003 — Wi-Fi NAT](ADR-003-wifi-nat-instead-of-bridging.md)
+- [ADR-004 — Cloudflare Tunnel](ADR-004-cloudflare-tunnel.md)
+- [ADR-005 — HTTP/2 tunnel transport](ADR-005-http2-for-cloudflare-tunnel.md)
+- [ADR-006 — Traefik routing](ADR-006-traefik-reverse-proxy.md)
+- [ADR-007 — Authentik for Seerr](ADR-007-authentik-authentication.md)
+- [ADR-008 — Reject Tailscale](ADR-008-no-tailscale.md)
+- [ADR-009 — Avoid router port forwarding](ADR-009-no-router-port-forwarding.md)
+- [ADR-010 — Keep Proxmox private](ADR-010-private-proxmox-management.md)
+- [ADR-011 — Dedicated downloader VM](ADR-011-dedicated-downloader-vm.md)
+- [ADR-012 — Docker in CT 102](ADR-012-docker-media-host-in-lxc.md)
+- [ADR-013 — Separate system and bulk storage](ADR-013-storage-separation.md)
+- [ADR-014 — Hardlink-capable imports](ADR-014-hardlink-based-importing.md)
+- [ADR-015 — Host-level monitoring](ADR-015-proxmenux-monitor.md)
+- [ADR-016 — Separate movie and TV automation](ADR-016-sonarr-and-radarr-automation.md)
+- [ADR-017 — Retire the deletion experiment](ADR-017-abandon-cleanarr.md)
+
+[Documentation index](../README.md)

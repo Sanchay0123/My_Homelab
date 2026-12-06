@@ -1,0 +1,7 @@
+# Illustrative NAT table. Forward authorization belongs in the host firewall.
+table ip homelab_example {
+    chain postrouting {
+        type nat hook postrouting priority srcnat; policy accept;
+        ip saddr 10.99.0.0/24 oifname "wlp3s0" masquerade
+    }
+}

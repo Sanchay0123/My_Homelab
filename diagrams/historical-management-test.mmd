@@ -1,0 +1,5 @@
+flowchart LR
+  U[Remote test user] --> C[Former Cloudflare hostname]
+  C --> P[Temporary direct Proxmox origin 8006]
+  P --> V[Origin TLS verification was disabled]
+  V --> E[Experiment superseded by private access]

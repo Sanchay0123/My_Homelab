@@ -1,0 +1,13 @@
+flowchart LR
+  S[CT 102 Seerr] --> R[CT 102 Radarr]
+  S --> T[CT 102 Sonarr]
+  P[CT 102 Prowlarr] -.->|Sync details undocumented| R
+  P -.-> T
+  R --> Q[VM 101 qBittorrent]
+  T --> Q
+  R --> L[Movie library]
+  T --> V[TV library]
+  L --> J[CT 102 Jellyfin]
+  V --> J
+  M[Music library] -.-> N[Navidrome]
+  I[Lidarr] -.-> M

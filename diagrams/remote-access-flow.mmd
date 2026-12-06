@@ -1,0 +1,7 @@
+flowchart LR
+  U[Remote client] --> D[Public DNS and Cloudflare edge]
+  F[VM 100 cloudflared] -->|Outbound HTTP/2 connector| D
+  D -->|Requests over connector| F
+  F --> T[Traefik 127.0.0.1:80]
+  T --> J[CT 102 Jellyfin 8096]
+  T --> S[CT 102 Seerr 5055]

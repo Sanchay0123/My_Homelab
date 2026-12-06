@@ -1,0 +1,6 @@
+flowchart LR
+  U[Remote user] --> T[Cloudflare and Traefik]
+  T --> A[Authentik policy]
+  A -->|Allowed| S[Seerr]
+  T --> J[Jellyfin application login]
+  L[Private operator] --> P[Private management]

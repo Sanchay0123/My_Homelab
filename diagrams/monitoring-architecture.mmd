@@ -1,0 +1,5 @@
+flowchart LR
+  L[LAN operator] --> A[Proxmox credentials]
+  A --> M[Proxmox host ProxMenux Monitor 8008]
+  M --> H[Node CPU RAM and storage]
+  M --> G[VM and LXC information]

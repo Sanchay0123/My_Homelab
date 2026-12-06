@@ -1,0 +1,7 @@
+flowchart LR
+  G[VM 100] --> B[vmbr1 private bridge]
+  D[VM 101] --> B
+  M[CT 102] --> B
+  B --> R[Proxmox gateway 10.99.0.1]
+  R --> N[IPv4 forwarding and masquerade]
+  N --> W[wlp3s0]

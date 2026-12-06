@@ -1,0 +1,9 @@
+# Illustrative override fragment. Merge with the real importer service.
+services:
+  importer:
+    volumes:
+      - type: bind
+        source: /mnt/example-media
+        target: /data
+        bind:
+          create_host_path: false

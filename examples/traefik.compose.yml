@@ -1,0 +1,13 @@
+services:
+  traefik:
+    image: traefik:v3.6
+    ports:
+      - "127.0.0.1:80:80"
+    volumes:
+      - ./traefik.yml:/etc/traefik/traefik.yml:ro
+      - ./dynamic:/etc/traefik/dynamic:ro
+    networks:
+      - homelab-proxy
+networks:
+  homelab-proxy:
+    external: true

@@ -1,0 +1,12 @@
+http:
+  routers:
+    jellyfin:
+      rule: "Host(`watch.example.com`)"
+      entryPoints:
+        - web
+      service: jellyfin
+  services:
+    jellyfin:
+      loadBalancer:
+        servers:
+          - url: http://10.99.0.102:8096

@@ -1,0 +1,7 @@
+# Illustrative fragment for the Proxmox host
+auto vmbr1
+iface vmbr1 inet static
+    address 10.99.0.1/24
+    bridge-ports none
+    bridge-stp off
+    bridge-fd 0

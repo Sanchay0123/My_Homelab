@@ -1,0 +1,8 @@
+flowchart LR
+  U[User] --> S[Seerr]
+  S --> T[Sonarr]
+  T --> Q[qBittorrent]
+  Q --> D[Download storage]
+  D --> I[Sonarr import]
+  I --> L[TV library]
+  L --> J[Jellyfin]
